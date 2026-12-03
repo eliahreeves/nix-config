@@ -54,8 +54,11 @@ window-rule {
     clip-to-geometry true
 }
 window-rule {
-    match app-id="(firefox|zen-beta)$" title="^Picture-in-Picture$"
+    match title="(?i)^picture[- ]in[- ]picture$"
     open-floating true
+    default-column-width { fixed 480; }
+    default-window-height { fixed 270; }
+    default-floating-position x=32 y=32 relative-to="bottom-right"
 }
 window-rule {
     match app-id="^foot$"

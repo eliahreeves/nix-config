@@ -17,7 +17,6 @@
       steam
       tuned
       printing
-      # eko
       undervolt
       capslock-arrow-keys
       theme
@@ -92,6 +91,7 @@
     };
 
     networking.hostName = "machine";
+    networking.networkmanager.wifi.powersave = false;
     users = {
       mutableUsers = false;
       users.erreeves = {

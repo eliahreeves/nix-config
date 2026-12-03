@@ -54,7 +54,7 @@
             '';
           }
         ];
-        extraConfig = builtins.readFile ./data/.tmux.conf;
+        extraConfig = builtins.readFile ./data/tmux.conf;
       };
     };
   };

@@ -38,7 +38,7 @@ now(function()
 end)
 
 now(function()
-  local blacklist = { "ltex_plus" }
+  local blacklist = { "harper_ls" }
   local predicate = function(notif)
     if not notif.msg then
       return true

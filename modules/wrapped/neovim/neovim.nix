@@ -103,7 +103,7 @@
           rustfmt
           # latex
           texlab
-          ltex-ls-plus
+          harper
           # sql
           sql-formatter
           # kdl

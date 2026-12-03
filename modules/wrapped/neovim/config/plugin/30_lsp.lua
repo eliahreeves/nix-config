@@ -46,7 +46,7 @@ now(function()
     "gopls",
     "rust_analyzer",
     "texlab",
-    "ltex_plus",
+    "harper_ls",
     "vtsls",
     "pyright",
     "svelte",
