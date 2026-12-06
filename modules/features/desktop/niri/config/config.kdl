@@ -6,6 +6,7 @@ input {
     touchpad {
         tap
         natural-scroll
+        dwt
     }
     mouse {
 
@@ -56,8 +57,12 @@ window-rule {
 window-rule {
     match title="(?i)^picture[- ]in[- ]picture$"
     open-floating true
-    default-column-width { fixed 480; }
-    default-window-height { fixed 270; }
+    default-column-width {
+        fixed 480
+    }
+    default-window-height {
+        fixed 270
+    }
     default-floating-position x=32 y=32 relative-to="bottom-right"
 }
 window-rule {
@@ -67,6 +72,9 @@ window-rule {
 binds {
     Mod+Shift+Slash {
         show-hotkey-overlay
+    }
+    Mod+S repeat=false {
+        spawn-sh "handy-toggle"
     }
     Mod+P {
         spawn-sh "noctalia msg panel-toggle session"

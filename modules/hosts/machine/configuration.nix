@@ -6,6 +6,7 @@
     imports = with self.modules.nixos; [
       kicad
       erreeves
+      tts
       helium
       artcraft
       kdenlive
